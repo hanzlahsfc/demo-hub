@@ -33,7 +33,16 @@
   border-bottom-color: var(--crimson);
 }
 
+/* Showcase page: CTA only, so the band clears the fixed nav. */
+main.showcase-cta {
+  padding-top: 80px;
+}
+
 @media (max-width: 768px) {
+  main.showcase-cta {
+    padding-top: 80px;
+  }
+
   .front {
     padding-top: 112px;
     padding-bottom: 72px;

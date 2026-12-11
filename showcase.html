@@ -16,6 +16,7 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/assets/hub.css">
+  <link rel="stylesheet" href="/assets/front.css">
 
   <noscript>
     <style>
@@ -24,7 +25,7 @@
   </noscript>
 </head>
 <body>
-  <a class="skip-link" href="#demos">Skip to the demos</a>
+  <a class="skip-link" href="#cta">Skip to contact</a>
 
   <header class="demo-nav" id="site-nav">
     <a class="nav-logo" href="/">
@@ -40,112 +41,8 @@
     </nav>
   </header>
 
-  <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-shapes" aria-hidden="true">
-        <div class="hero-shape hero-shape-a" data-depth="1.4">
-          <div class="hero-shape-float float-a">
-            <img src="/assets/cemzlah/hero-shape-1.png" alt="" width="1600" height="1600" decoding="async">
-          </div>
-        </div>
-        <div class="hero-shape hero-shape-b" data-depth="0.8">
-          <div class="hero-shape-float float-b">
-            <img src="/assets/cemzlah/hero-shape-2.png" alt="" width="512" height="512" decoding="async">
-          </div>
-        </div>
-        <div class="hero-shape hero-shape-c" data-depth="1.0">
-          <div class="hero-shape-float float-c">
-            <img src="/assets/cemzlah/hero-shape-3.png" alt="" width="512" height="512" decoding="async">
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-wrap">
-        <p class="hero-kick intro intro-1">Live product demos</p>
-        <h1 class="hero-h1 intro intro-2" id="hero-title">
-          Software,<br>
-          orders &amp;<br>
-          <span>real ledgers.</span>
-        </h1>
-        <p class="hero-p intro intro-3">Two working products from the Cemzlah workshop: a wholesale accounting suite and a restaurant point of sale. Both are live, so open one and click through the real thing.</p>
-        <div class="hero-btns intro intro-4">
-          <a class="btn-primary" href="/">Open the demos</a>
-          <a class="btn-secondary" href="https://cemzlah.com">Visit cemzlah.com</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section demos" id="demos" aria-labelledby="demos-title">
-      <div class="section-inner">
-        <div class="section-head reveal">
-          <div>
-            <p class="section-label">Selected builds</p>
-            <h2 class="section-h2" id="demos-title">The demos</h2>
-          </div>
-          <p class="section-sub">Two production builds, live and clickable. No sign-up, no walkthrough, just the software as it runs.</p>
-        </div>
-
-        <div class="demos-grid">
-          <div class="reveal">
-            <a class="demo-card" href="/wholesale-pos">
-              <div class="card-chrome" aria-hidden="true">
-                <span class="card-dot"></span>
-                <span class="card-dot"></span>
-                <span class="card-dot"></span>
-                <span class="card-domain">wholesale-pos</span>
-              </div>
-              <div class="card-shot">
-                <img src="/assets/shots/wholesale-pos.png" alt="Wholesale Business POS dashboard showing sales, stock, and customer and supplier ledger totals" width="1200" height="800" loading="eager" decoding="async">
-                <span class="shot-status">Live</span>
-              </div>
-              <div class="card-body">
-                <p class="card-meta">Accounting / Wholesale</p>
-                <h3 class="card-title">Wholesale Business POS</h3>
-                <p class="card-blurb">Wholesale accounting and stock control. Sales, purchases, customer and supplier ledgers, receivables, payables, expenses and reports.</p>
-                <div class="card-foot">
-                  <span class="card-foot-label">Open demo</span>
-                  <span class="card-arrow" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" focusable="false">
-                      <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                  </span>
-                </div>
-              </div>
-            </a>
-          </div>
-
-          <div class="reveal">
-            <a class="demo-card" href="/restaurant-pos">
-              <div class="card-chrome" aria-hidden="true">
-                <span class="card-dot"></span>
-                <span class="card-dot"></span>
-                <span class="card-dot"></span>
-                <span class="card-domain">restaurant-pos</span>
-              </div>
-              <div class="card-shot">
-                <img src="/assets/shots/restaurant-pos.png" alt="Restaurant POS showing tables, orders and daily sales totals" width="1200" height="800" loading="lazy" decoding="async">
-                <span class="shot-status">Live</span>
-              </div>
-              <div class="card-body">
-                <p class="card-meta">POS / Restaurant</p>
-                <h3 class="card-title">Restaurant POS</h3>
-                <p class="card-blurb">Restaurant point of sale. Tables, delivery, kitchen display, stock and daily reports.</p>
-                <div class="card-foot">
-                  <span class="card-foot-label">Open demo</span>
-                  <span class="card-arrow" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" focusable="false">
-                      <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                  </span>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta-band" aria-labelledby="cta-title">
+  <main class="showcase-cta">
+    <section class="cta-band" id="cta" aria-labelledby="cta-title">
       <div class="cta-inner reveal">
         <p class="section-label">Built by Cemzlah</p>
         <h2 class="cta-title" id="cta-title">Want <span>your own?</span></h2>
