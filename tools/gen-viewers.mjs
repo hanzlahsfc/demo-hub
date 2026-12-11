@@ -64,6 +64,10 @@ function renderPage(demo) {
 
   const tagPill = tag ? `\n      <span class="topbar__tag">${tag}</span>` : "";
 
+  const powered = demo.poweredBy
+    ? `\n  <a class="powered" href="https://cemzlah.com" target="_blank" rel="noopener noreferrer">Powered by <strong>Cemzlah</strong></a>`
+    : "";
+
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -141,7 +145,7 @@ function renderPage(demo) {
       <path d="M15 20v-5h5"></path>
     </svg>
   </button>
-
+${powered}
   <script src="/assets/viewer.js" defer></script>
 </body>
 </html>

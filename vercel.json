@@ -55,6 +55,16 @@
       "source": "/tikka-pos.html",
       "destination": "/restaurant-pos",
       "permanent": true
+    },
+    {
+      "source": "/az-food-corner",
+      "destination": "/restaurant-website",
+      "permanent": true
+    },
+    {
+      "source": "/az-food-corner.html",
+      "destination": "/restaurant-website",
+      "permanent": true
     }
   ]
 }

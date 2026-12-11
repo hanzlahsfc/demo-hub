@@ -26,13 +26,14 @@
       "featured": true
     },
     {
-      "slug": "az-food-corner",
-      "name": "AZ Food Corner",
+      "slug": "restaurant-website",
+      "name": "Restaurant Website",
       "blurb": "Restaurant website with an online menu, deals, delivery or pick-up and live order tracking.",
       "url": "https://az-food-corner.vercel.app",
       "tags": ["Restaurant", "Website", "Next.js"],
       "accent": "#b91c1c",
-      "featured": true
+      "featured": true,
+      "poweredBy": true
     },
     {
       "slug": "japan-mobiles",
