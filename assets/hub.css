@@ -90,7 +90,7 @@ button {
 }
 
 [id] {
-  scroll-margin-top: 96px;
+  scroll-margin-top: 65px;
 }
 
 /* --------------------------------------------------------------------------
@@ -863,6 +863,13 @@ button {
   .section {
     padding-top: 96px;
     padding-bottom: 96px;
+  }
+
+  /* Slightly narrower so the blob clears the headline on small laptops,
+     between the source's 900px step and the full 280px size. */
+  .hero-shape-a {
+    width: 220px;
+    left: -7%;
   }
 }
 

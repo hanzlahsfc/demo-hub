@@ -3,60 +3,48 @@
   "trailingSlash": false,
   "headers": [
     {
-      "source": "/sw.js",
+      "source": "/assets/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "no-store, no-cache, must-revalidate, max-age=0"
-        },
-        {
-          "key": "Service-Worker-Allowed",
-          "value": "/"
+          "value": "public, max-age=86400"
         }
-      ]
-    },
-    {
-      "source": "/assets/shots/(.*)",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=86400" }
-      ]
-    },
-    {
-      "source": "/assets/cemzlah/(.*)",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=86400" }
-      ]
-    },
-    {
-      "source": "/assets/hub.js",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
-      ]
-    },
-    {
-      "source": "/assets/hub.css",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
-      ]
-    },
-    {
-      "source": "/assets/viewer.js",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
-      ]
-    },
-    {
-      "source": "/assets/viewer.css",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/bismillah",
+      "destination": "/wholesale-pos",
+      "permanent": true
+    },
+    {
+      "source": "/bismillah.html",
+      "destination": "/wholesale-pos",
+      "permanent": true
+    },
+    {
+      "source": "/tikka-pos",
+      "destination": "/restaurant-pos",
+      "permanent": true
+    },
+    {
+      "source": "/tikka-pos.html",
+      "destination": "/restaurant-pos",
+      "permanent": true
     }
   ]
 }

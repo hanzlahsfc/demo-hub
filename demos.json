@@ -8,8 +8,8 @@
   },
   "demos": [
     {
-      "slug": "bismillah",
-      "name": "Bismillah Business Suite",
+      "slug": "wholesale-pos",
+      "name": "Wholesale Business POS",
       "blurb": "Wholesale accounting and stock control. Sales, purchases, customer and supplier ledgers, receivables, payables, expenses and reports.",
       "url": "https://demo-buisiness-software.vercel.app",
       "tags": ["Accounting", "Wholesale", "Next.js"],
@@ -17,9 +17,9 @@
       "featured": true
     },
     {
-      "slug": "tikka-pos",
-      "name": "New Punjab Tikka Shop",
-      "blurb": "Restaurant point of sale for a tikka shop. Tables, delivery, kitchen display, stock and daily reports.",
+      "slug": "restaurant-pos",
+      "name": "Restaurant POS",
+      "blurb": "Restaurant point of sale. Tables, delivery, kitchen display, stock and daily reports.",
       "url": "https://new-punjab-tikka-pos.vercel.app",
       "tags": ["POS", "Restaurant", "React"],
       "accent": "#c2410c",
