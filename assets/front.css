@@ -10,39 +10,7 @@
   letter-spacing: -2px;
 }
 
-.front-note {
-  margin-top: 30px;
-  color: var(--text-light);
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 1.5px;
-  line-height: 1.8;
-  text-transform: uppercase;
-}
-
-.front-note a {
-  color: var(--crimson);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.front-note a:hover,
-.front-note a:focus-visible {
-  border-bottom-color: var(--crimson);
-}
-
-/* Showcase page: CTA only, so the band clears the fixed nav. */
-main.showcase-cta {
-  padding-top: 80px;
-}
-
 @media (max-width: 768px) {
-  main.showcase-cta {
-    padding-top: 80px;
-  }
-
   .front {
     padding-top: 112px;
     padding-bottom: 72px;

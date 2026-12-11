@@ -27,6 +27,16 @@
   ],
   "redirects": [
     {
+      "source": "/showcase",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/showcase.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/bismillah",
       "destination": "/wholesale-pos",
       "permanent": true
