@@ -17,6 +17,7 @@
 
   <link rel="stylesheet" href="/assets/hub.css">
   <link rel="stylesheet" href="/assets/front.css">
+  <link rel="stylesheet" href="/assets/chrome.css">
 
   <noscript>
     <style>
@@ -27,18 +28,36 @@
 <body>
   <a class="skip-link" href="#demos">Skip to the demos</a>
 
-  <header class="demo-nav" id="site-nav">
+  <nav class="demo-nav" id="top">
     <a class="nav-logo" href="/">
       <img src="/assets/cemzlah/logo.png" alt="Cemzlah" width="44" height="44">
     </a>
 
-    <nav class="nav-right" aria-label="Primary">
-      <ul class="nav-links">
-        <li><a href="https://cemzlah.com">Cemzlah.com</a></li>
+    <div class="nav-right">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="https://cemzlah.com/portfolio">Portfolio</a></li>
+        <li><a href="https://cemzlah.com/#performance">Performance</a></li>
+        <li><a href="https://cemzlah.com/contact">Contact</a></li>
+        <li><a href="https://cemzlah.com/#reviews">Reviews</a></li>
+        <li><a href="https://cemzlah.com/affiliate">Affiliate</a></li>
+        <li><a href="https://nadireskills.com/" target="_blank" rel="noopener noreferrer">Partner</a></li>
+        <li><a href="https://cemzlah.com/blog">Blog</a></li>
+        <li><a href="https://studio.cemzlah.com" class="nav-cta">Sign In</a></li>
       </ul>
-      <a class="nav-cta" href="https://cemzlah.com">Talk to us</a>
-    </nav>
-  </header>
+
+      <button
+        class="hamburger"
+        type="button"
+        aria-label="Menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
 
   <main>
     <section class="section front" id="demos" aria-labelledby="demos-title">
@@ -124,40 +143,110 @@
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="demo-footer">
     <div class="footer-grid">
-      <div class="footer-brand">
-        <a class="footer-logo" href="/">
-          <img src="/assets/cemzlah/logo.png" alt="Cemzlah" width="50" height="50">
-        </a>
-        <p class="footer-tagline">Live product demos from the Cemzlah workshop.</p>
+      <div>
+        <div class="footer-logo">
+          <img src="/assets/cemzlah/logo.png" alt="CZ Logo" width="50" height="50">
+        </div>
+        <p class="footer-tagline">Custom-coded software, apps, websites, AI tools, and games for small businesses. We believe you deserve better than templates.</p>
+        <a href="https://cemzlah.com/contact" class="btn-primary footer-cta">Get Started Free</a>
       </div>
 
-      <nav class="footer-col" aria-labelledby="footer-demos-title">
-        <h2 class="footer-col-title" id="footer-demos-title">Demos</h2>
+      <details class="footer-col">
+        <summary class="footer-col-title">
+          <span>Navigation</span>
+          <svg class="footer-col-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
         <ul class="footer-links">
-          <li><a href="/wholesale-pos">Wholesale Business POS</a></li>
-          <li><a href="/restaurant-pos">Restaurant POS</a></li>
-        </ul>
-      </nav>
-
-      <nav class="footer-col" aria-labelledby="footer-cemzlah-title">
-        <h2 class="footer-col-title" id="footer-cemzlah-title">Cemzlah</h2>
-        <ul class="footer-links">
-          <li><a href="https://cemzlah.com">Website</a></li>
+          <li><a href="https://cemzlah.com">Home</a></li>
+          <li><a href="https://cemzlah.com/#services">Services</a></li>
+          <li><a href="https://cemzlah.com/portfolio">Portfolio</a></li>
+          <li><a href="https://cemzlah.com/#performance">Performance</a></li>
           <li><a href="https://cemzlah.com/contact">Contact</a></li>
+          <li><a href="https://cemzlah.com/#reviews">Reviews</a></li>
+          <li><a href="https://cemzlah.com/blog">Blog</a></li>
+          <li><a href="https://cemzlah.com/partners">Partners</a></li>
         </ul>
-      </nav>
+      </details>
+
+      <details class="footer-col">
+        <summary class="footer-col-title">
+          <span>Services</span>
+          <svg class="footer-col-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <ul class="footer-links">
+          <li><a href="https://cemzlah.com/services/web-development">Web Design</a></li>
+          <li><a href="https://cemzlah.com/services/software-development">Apps &amp; Software</a></li>
+          <li><a href="https://cemzlah.com/services/shopify-development">Shopify &amp; WordPress</a></li>
+          <li><a href="https://cemzlah.com/services/wordpress-plugin-development">WordPress Plugins</a></li>
+          <li><a href="https://cemzlah.com/services/ai-tools-development">AI Tools &amp; Games</a></li>
+        </ul>
+      </details>
+
+      <details class="footer-col">
+        <summary class="footer-col-title">
+          <span>Products</span>
+          <svg class="footer-col-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <ul class="footer-links">
+          <li><a href="https://cemzlah.com/pixelcapture">PixelCapture</a></li>
+          <li><a href="https://ai.cemzlah.com" target="_blank" rel="noopener noreferrer">AI Receptionist</a></li>
+        </ul>
+      </details>
+
+      <details class="footer-col">
+        <summary class="footer-col-title">
+          <span>Contact</span>
+          <svg class="footer-col-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@cemzlah.com">hello@cemzlah.com</a></li>
+          <li><a href="https://calendly.com/hanzlahsfc/30min" target="_blank" rel="noopener noreferrer">Book a Free Call</a></li>
+          <li><a href="https://cemzlah.com/contact">Contact Us</a></li>
+        </ul>
+      </details>
+
+      <details class="footer-col" data-footer-col="socials">
+        <summary class="footer-col-title">
+          <span>Socials</span>
+          <svg class="footer-col-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <ul class="footer-links">
+          <li><a href="https://www.instagram.com/cemzlah/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://x.com/cemzlah" target="_blank" rel="noopener noreferrer">X</a></li>
+          <li><a href="https://www.tiktok.com/@cemzlah" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+          <li><a href="https://www.youtube.com/@cemzlah" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://discord.gg/45v6mbG738" target="_blank" rel="noopener noreferrer">Discord</a></li>
+        </ul>
+      </details>
     </div>
 
     <div class="footer-bottom">
-      <p class="footer-copy">&copy; 2026 Cemzlah. All rights reserved.</p>
+      <div class="footer-copy">&copy; 2026 Cemzlah LLC. All Rights Reserved.</div>
       <div class="footer-legal">
-        <a href="https://cemzlah.com/privacy">Privacy</a>
-        <a href="https://cemzlah.com/terms">Terms</a>
+        <a href="https://cemzlah.com/privacy">Privacy Policy</a>
+        <a href="https://cemzlah.com/terms">Terms of Service</a>
+        <a href="https://stats.uptimerobot.com/ddipEW5yKo" target="_blank" rel="noopener noreferrer">Status</a>
       </div>
+      <a href="#top" class="footer-top">
+        Back to top
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </a>
     </div>
   </footer>
+
+  <a
+    href="https://wa.me/923487347275?text=Hi%21%20I%27m%20interested%20in%20getting%20a%20website%20built%20for%20my%20business."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp"
+    class="whatsapp-fab"
+  >
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5 1.128 6.744 3.046 9.378L1.054 31.29l6.118-1.958A15.9 15.9 0 0 0 16.004 32C24.826 32 32 24.822 32 16S24.826 0 16.004 0Zm9.302 22.602c-.388 1.096-1.94 2.006-3.17 2.27-.842.178-1.94.32-5.638-1.212-4.734-1.96-7.78-6.756-8.016-7.07-.226-.314-1.9-2.53-1.9-4.826s1.2-3.424 1.628-3.892c.388-.424.848-.532 1.13-.532.282 0 .564.004.81.016.26.012.608-.098.95.726.354.846 1.2 2.922 1.304 3.134.104.212.174.46.034.744-.13.292-.198.474-.388.73-.192.258-.404.576-.576.772-.192.22-.392.458-.168.898.224.438.996 1.644 2.14 2.664 1.47 1.31 2.71 1.716 3.094 1.906.384.19.608.158.832-.096.232-.26.982-1.144 1.244-1.538.258-.394.52-.328.878-.196.362.13 2.288 1.08 2.68 1.276.39.198.65.294.746.46.098.164.098.96-.29 2.056Z" />
+    </svg>
+  </a>
 
   <script src="/assets/hub.js" defer></script>
 </body>

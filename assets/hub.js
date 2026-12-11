@@ -20,6 +20,7 @@
 
   ready(function () {
     initNav();
+    initMobileMenu();
     initReveal();
     initAnchors();
     initHeroParallax();
@@ -46,6 +47,53 @@
 
     window.addEventListener("scroll", onScroll, { passive: true });
     update();
+  }
+
+  /* Mobile navigation: the panel, scrim, scroll lock and Escape key. */
+
+  function initMobileMenu() {
+    var nav = doc.querySelector(".demo-nav");
+    var button = doc.querySelector(".hamburger");
+    var links = doc.getElementById("nav-links");
+    if (!nav || !button || !links) return;
+
+    var backdrop = null;
+
+    function setOpen(open) {
+      links.classList.toggle("open", open);
+      button.classList.toggle("open", open);
+      button.setAttribute("aria-expanded", open ? "true" : "false");
+      doc.body.style.overflow = open ? "hidden" : "";
+
+      if (open && !backdrop) {
+        backdrop = doc.createElement("div");
+        backdrop.className = "nav-backdrop";
+        backdrop.setAttribute("aria-hidden", "true");
+        backdrop.addEventListener("click", function () {
+          setOpen(false);
+        });
+        nav.appendChild(backdrop);
+      } else if (!open && backdrop) {
+        nav.removeChild(backdrop);
+        backdrop = null;
+      }
+    }
+
+    button.addEventListener("click", function () {
+      setOpen(!links.classList.contains("open"));
+    });
+
+    links.addEventListener("click", function (event) {
+      if (event.target.closest("a")) setOpen(false);
+    });
+
+    doc.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") setOpen(false);
+    });
+
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 768) setOpen(false);
+    });
   }
 
   /* Reveal on scroll, with a non-animated fallback. */
