@@ -24,6 +24,24 @@
       "tags": ["POS", "Restaurant", "React"],
       "accent": "#c2410c",
       "featured": true
+    },
+    {
+      "slug": "az-food-corner",
+      "name": "AZ Food Corner",
+      "blurb": "Restaurant website with an online menu, deals, delivery or pick-up and live order tracking.",
+      "url": "https://az-food-corner.vercel.app",
+      "tags": ["Restaurant", "Website", "Next.js"],
+      "accent": "#b91c1c",
+      "featured": true
+    },
+    {
+      "slug": "japan-mobiles",
+      "name": "Japan Mobiles & Accessories",
+      "blurb": "Shop billing for mobiles and accessories. Barcode labels, receipts, customer ledger and sales history.",
+      "url": "https://japanmobiles.vercel.app",
+      "tags": ["Retail", "POS", "Vite"],
+      "accent": "#17807d",
+      "featured": true
     }
   ]
 }
