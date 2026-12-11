@@ -3,100 +3,194 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cemzlah Demo Lab — Live product demos</title>
-  <meta name="description" content="A working directory of live product demos from the Cemzlah workshop: accounting suites, point of sale, storefronts, catalogues and portfolios.">
-  <meta name="theme-color" content="#070b10">
-  <meta name="color-scheme" content="dark">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070b10'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-size='18' font-weight='700' fill='%2346e0b0' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+  <title>Demo Lab | Software, orders and real ledgers | Cemzlah</title>
+  <meta name="description" content="Two live products from the Cemzlah workshop: a wholesale accounting suite and a restaurant point of sale. Open either demo and use the real thing.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cemzlah Demo Lab">
+  <meta property="og:description" content="Two live products, two real workflows. Open the accounting suite or the restaurant point of sale.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="/assets/hub.css">
+
+  <noscript>
+    <style>
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#demos">Skip to the demos</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="/" aria-label="Cemzlah Demo Lab, home">
-        <span class="brand-mark">Cemzlah</span>
-        <span class="brand-pill">Demo Lab</span>
-      </a>
-      <a class="site-link" href="https://cemzlah.com" target="_blank" rel="noopener">
-        <span>cemzlah.com</span>
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
-          <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
-    </div>
+  <header class="demo-nav" id="site-nav">
+    <a class="nav-logo" href="/">
+      <img src="/assets/cemzlah/logo.png" alt="Cemzlah" width="44" height="44">
+    </a>
+
+    <nav class="nav-right" aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#demos">Demos</a></li>
+        <li><a href="https://cemzlah.com">Cemzlah.com</a></li>
+      </ul>
+      <a class="nav-cta" href="https://cemzlah.com">Talk to us</a>
+    </nav>
   </header>
 
-  <main id="main">
-    <section class="hero container" aria-labelledby="hero-title">
-      <p class="eyebrow">
-        <span class="live-dot" aria-hidden="true"></span>
-        <span id="live-count">Live builds</span>
-      </p>
-
-      <h1 id="hero-title">See the software before you commit.</h1>
-
-      <p class="lede">
-        Real products running on real data — accounting suites, point of sale terminals,
-        storefronts and portfolios you can open and click through.
-      </p>
-
-      <div class="toolbar" role="search" aria-label="Filter demos">
-        <div class="search-row">
-          <label class="sr-only" for="search">Search demos</label>
-          <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
-            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
-            <path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-          <input id="search" class="search-input" type="search" placeholder="Search demos, industries, stacks" autocomplete="off" spellcheck="false" enterkeyhint="search">
-          <button id="search-clear" class="search-clear" type="button" aria-label="Clear search" hidden>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
-              <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-            </svg>
-          </button>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-shapes" aria-hidden="true">
+        <div class="hero-shape hero-shape-a" data-depth="1.4">
+          <div class="hero-shape-float float-a">
+            <img src="/assets/cemzlah/hero-shape-1.png" alt="" width="1600" height="1600" decoding="async">
+          </div>
         </div>
-        <div class="chips" id="chips" role="group" aria-label="Filter by tag"></div>
+        <div class="hero-shape hero-shape-b" data-depth="0.8">
+          <div class="hero-shape-float float-b">
+            <img src="/assets/cemzlah/hero-shape-2.png" alt="" width="512" height="512" decoding="async">
+          </div>
+        </div>
+        <div class="hero-shape hero-shape-c" data-depth="1.0">
+          <div class="hero-shape-float float-c">
+            <img src="/assets/cemzlah/hero-shape-3.png" alt="" width="512" height="512" decoding="async">
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-wrap">
+        <p class="hero-kick intro intro-1">Live product demos</p>
+        <h1 class="hero-h1 intro intro-2" id="hero-title">
+          Software,<br>
+          orders &amp;<br>
+          <span>real ledgers.</span>
+        </h1>
+        <p class="hero-p intro intro-3">Two working products from the Cemzlah workshop: a wholesale accounting suite and a restaurant point of sale. Both are live, so open one and click through the real thing.</p>
+        <div class="hero-btns intro intro-4">
+          <a class="btn-primary" href="#demos">Open the demos</a>
+          <a class="btn-secondary" href="https://cemzlah.com">Visit cemzlah.com</a>
+        </div>
       </div>
     </section>
 
-    <section class="library container" aria-labelledby="library-title">
-      <div class="results-bar">
-        <h2 id="library-title" class="sr-only">Demo library</h2>
-        <p class="result-count" id="count" role="status" aria-live="polite">Loading demos…</p>
+    <section class="section demos" id="demos" aria-labelledby="demos-title">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-label">Selected builds</p>
+            <h2 class="section-h2" id="demos-title">The demos</h2>
+          </div>
+          <p class="section-sub">Two production builds, live and clickable. No sign-up, no walkthrough, just the software as it runs.</p>
+        </div>
+
+        <div class="demos-grid">
+          <div class="reveal">
+            <a class="demo-card" href="/bismillah">
+              <div class="card-chrome" aria-hidden="true">
+                <span class="card-dot"></span>
+                <span class="card-dot"></span>
+                <span class="card-dot"></span>
+                <span class="card-domain">bismillah-demo</span>
+              </div>
+              <div class="card-shot">
+                <img src="/assets/shots/bismillah.png" alt="Bismillah Business Suite dashboard showing sales, stock, and customer and supplier ledger totals" width="1200" height="800" loading="eager" decoding="async">
+                <span class="shot-status">Live</span>
+              </div>
+              <div class="card-body">
+                <p class="card-meta">Accounting / Wholesale</p>
+                <h3 class="card-title">Bismillah Business Suite</h3>
+                <p class="card-blurb">Wholesale accounting and stock control. Sales, purchases, customer and supplier ledgers, receivables, payables, expenses and reports.</p>
+                <div class="card-foot">
+                  <span class="card-foot-label">Open demo</span>
+                  <span class="card-arrow" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" focusable="false">
+                      <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="reveal">
+            <a class="demo-card" href="/tikka-pos">
+              <div class="card-chrome" aria-hidden="true">
+                <span class="card-dot"></span>
+                <span class="card-dot"></span>
+                <span class="card-dot"></span>
+                <span class="card-domain">tikka-pos</span>
+              </div>
+              <div class="card-shot">
+                <img src="/assets/shots/tikka-pos.png" alt="New Punjab Tikka Shop point of sale showing tables, orders and daily sales totals" width="1200" height="800" loading="lazy" decoding="async">
+                <span class="shot-status">Live</span>
+              </div>
+              <div class="card-body">
+                <p class="card-meta">POS / Restaurant</p>
+                <h3 class="card-title">New Punjab Tikka Shop</h3>
+                <p class="card-blurb">Restaurant point of sale for a tikka shop. Tables, delivery, kitchen display, stock and daily reports.</p>
+                <div class="card-foot">
+                  <span class="card-foot-label">Open demo</span>
+                  <span class="card-arrow" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" focusable="false">
+                      <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="grid" id="grid" aria-busy="true"></div>
-
-      <div class="state" id="empty" hidden>
-        <p class="state-kicker">No matches</p>
-        <p class="state-title">Nothing matches those filters.</p>
-        <p class="state-text">Try a different search, or clear the filters to see every build.</p>
-        <button class="btn" type="button" id="reset">Clear filters</button>
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="cta-inner reveal">
+        <p class="section-label">Built by Cemzlah</p>
+        <h2 class="cta-title" id="cta-title">Want <span>your own?</span></h2>
+        <p class="cta-sub">We build software like this for businesses that run on real orders, real stock and real money.</p>
+        <div class="hero-btns">
+          <a class="btn-primary" href="https://cemzlah.com">Start a project</a>
+          <a class="btn-secondary" href="#demos">View the demos</a>
+        </div>
       </div>
-
-      <noscript>
-        <p class="state-text">This directory needs JavaScript to load the demo list.</p>
-      </noscript>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="footer-grid">
       <div class="footer-brand">
-        <span class="brand-mark">Cemzlah</span>
-        <p class="footer-line">Demos run on their own infrastructure and reset their own data.</p>
+        <a class="footer-logo" href="/">
+          <img src="/assets/cemzlah/logo.png" alt="Cemzlah" width="50" height="50">
+        </a>
+        <p class="footer-tagline">Live products from the Cemzlah workshop. Built for businesses that run on real orders and real money.</p>
       </div>
-      <a class="footer-link" href="https://cemzlah.com" target="_blank" rel="noopener">
-        <span>cemzlah.com</span>
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
-          <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
+
+      <nav class="footer-col" aria-labelledby="footer-demos-title">
+        <h2 class="footer-col-title" id="footer-demos-title">Demos</h2>
+        <ul class="footer-links">
+          <li><a href="/bismillah">Bismillah Business Suite</a></li>
+          <li><a href="/tikka-pos">New Punjab Tikka Shop</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-labelledby="footer-cemzlah-title">
+        <h2 class="footer-col-title" id="footer-cemzlah-title">Cemzlah</h2>
+        <ul class="footer-links">
+          <li><a href="https://cemzlah.com">Website</a></li>
+          <li><a href="https://cemzlah.com/portfolio">Portfolio</a></li>
+          <li><a href="https://cemzlah.com/contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2026 Cemzlah. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="https://cemzlah.com/privacy">Privacy</a>
+        <a href="https://cemzlah.com/terms">Terms</a>
+      </div>
     </div>
   </footer>
 

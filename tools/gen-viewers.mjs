@@ -59,18 +59,18 @@ function renderPage(demo) {
   const blurb = escapeHtml(demo.blurb);
   const src = escapeHtml(demo.src || demo.url);
   const tag = demo.tags.length ? escapeHtml(demo.tags[0]) : "";
-  const title = `${name} — Cemzlah Demo Lab`;
+  const title = `${name} - Cemzlah Demo Lab`;
   const pagePath = `/${demo.slug}`;
 
-  const tagPill = tag ? `\n        <span class="bar__tag">${tag}</span>` : "";
+  const tagPill = tag ? `\n      <span class="topbar__tag">${tag}</span>` : "";
 
   return `<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#070b10">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="color-scheme" content="light">
   <title>${title}</title>
   <meta name="description" content="${blurb}">
   <link rel="stylesheet" href="/assets/viewer.css">
@@ -83,27 +83,25 @@ function renderPage(demo) {
 </head>
 <body>
   <header class="topbar">
-    <div class="topbar__inner">
-      <a class="back" href="/" aria-label="All demos">
-        <svg class="back__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M19 12H5m0 0 6-6m-6 6 6 6"></path>
-        </svg>
-        <span class="back__label">All demos</span>
-      </a>
+    <a class="topbar__logo" href="/" aria-label="All demos">
+      <img src="/assets/cemzlah/logo.png" alt="" width="34" height="34" decoding="async">
+    </a>
 
-      <div class="bar__center">
-        <span class="bar__name" title="${name}">${name}</span>${tagPill}
-      </div>
+    <div class="topbar__center">
+      <h1 class="topbar__name" title="${name}">${name}</h1>${tagPill}
+    </div>
 
-      <button class="standalone" type="button" data-fullscreen aria-label="Toggle full screen">
-        <svg class="standalone__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <div class="topbar__actions">
+      <button class="fs-btn" type="button" data-fullscreen aria-pressed="false" aria-label="Toggle full screen">
+        <svg class="fs-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M4 9V4h5"></path>
           <path d="M20 9V4h-5"></path>
           <path d="M4 15v5h5"></path>
           <path d="M20 15v5h-5"></path>
         </svg>
-        <span class="standalone__label">Full screen</span>
+        <span class="fs-btn__label">Full screen</span>
       </button>
+      <a class="all-link" href="/">All demos</a>
     </div>
   </header>
 
@@ -119,16 +117,30 @@ function renderPage(demo) {
 
     <div class="viewer-overlay" data-viewer-overlay role="status" aria-live="polite">
       <span class="spinner" aria-hidden="true"></span>
-      <p class="viewer-overlay__text">Loading <strong>${name}</strong>…</p>
+      <p class="viewer-overlay__text">
+        <span class="viewer-overlay__kicker">Loading</span>
+        <strong class="viewer-overlay__name">${name}</strong>
+      </p>
     </div>
 
     <div class="viewer-error" data-viewer-error role="alert">
       <div class="viewer-error__inner">
-        <p><strong>${name}</strong> could not be loaded here. It may need a moment more.</p>
+        <span class="viewer-error__kicker">Connection issue</span>
+        <p class="viewer-error__title">${name}</p>
+        <p class="viewer-error__text">The demo did not load. Give it a moment and try again.</p>
         <a class="viewer-error__link" href="${pagePath}">Try again</a>
       </div>
     </div>
   </main>
+
+  <button class="viewer-restore" type="button" data-fullscreen aria-pressed="false" aria-label="Exit full screen" title="Exit full screen">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M9 4v5H4"></path>
+      <path d="M15 4v5h5"></path>
+      <path d="M9 20v-5H4"></path>
+      <path d="M15 20v-5h5"></path>
+    </svg>
+  </button>
 
   <script src="/assets/viewer.js" defer></script>
 </body>
@@ -167,21 +179,6 @@ async function main() {
     written += 1;
     console.log(`wrote ${demo.slug}.html`);
   }
-
-  const safeData = {
-    site: data.site ?? null,
-    demos: demos.map(({ slug, name, blurb, tags, accent, featured, shot }) => ({
-      slug,
-      name,
-      blurb,
-      tags,
-      accent,
-      featured: Boolean(featured),
-      shot: shot ?? `/assets/shots/${slug}.png`,
-    })),
-  };
-  await writeFile(join(hubRoot, "demos.public.json"), `${JSON.stringify(safeData, null, 2)}\n`, "utf8");
-  console.log("wrote demos.public.json");
 
   console.log(`\nDone: ${written} viewer page${written === 1 ? "" : "s"} generated from ${dataPath}`);
 }

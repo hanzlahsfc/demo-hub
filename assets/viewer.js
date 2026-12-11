@@ -1,9 +1,10 @@
 (() => {
   "use strict";
 
+  const body = document.body;
+  const frame = document.querySelector("[data-viewer-frame]");
   const overlay = document.querySelector("[data-viewer-overlay]");
   const errorPanel = document.querySelector("[data-viewer-error]");
-  const frame = document.querySelector("[data-viewer-frame]");
   const timeoutMs = 20000;
 
   let loaded = false;
@@ -22,32 +23,53 @@
     if (errorPanel) errorPanel.classList.add("is-visible");
   };
 
-  if (!frame) {
-    hideOverlay();
-    return;
-  }
-
-  frame.addEventListener("load", () => {
+  const markLoaded = () => {
+    if (loaded) return;
     loaded = true;
     window.clearTimeout(timer);
     if (errorPanel) errorPanel.classList.remove("is-visible");
     hideOverlay();
+  };
+
+  if (!frame) {
+    hideOverlay();
+  } else {
+    frame.addEventListener("load", markLoaded);
+    frame.addEventListener("error", showError);
+
+    /* The frame can finish before this deferred script attaches its listener
+       on a warm cache. Window load fires after every subframe has loaded. */
+    if (document.readyState === "complete") {
+      markLoaded();
+    } else {
+      window.addEventListener("load", markLoaded, { once: true });
+    }
+
+    timer = window.setTimeout(() => {
+      if (!loaded) showError();
+    }, timeoutMs);
+  }
+
+  /* Fullscreen is a CSS state: the bar hides and the stage grows to 100dvh.
+     Both the bar button and the floating exit button share the data attribute. */
+  const toggles = Array.from(document.querySelectorAll("[data-fullscreen]"));
+
+  const setFull = (on) => {
+    body.classList.toggle("is-full", on);
+    toggles.forEach((button) => {
+      button.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  };
+
+  toggles.forEach((button) => {
+    button.addEventListener("click", () => {
+      setFull(!body.classList.contains("is-full"));
+    });
   });
 
-  frame.addEventListener("error", showError);
-
-  timer = window.setTimeout(() => {
-    hideOverlay();
-    if (!loaded) showError();
-  }, timeoutMs);
-})();
-
-/* Full screen toggle (hides the bar, no navigation) */
-(() => {
-  const button = document.querySelector("[data-fullscreen]");
-  if (!button) return;
-  button.addEventListener("click", () => {
-    const isFull = document.body.classList.toggle("is-full");
-    button.setAttribute("aria-pressed", isFull ? "true" : "false");
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && body.classList.contains("is-full")) {
+      setFull(false);
+    }
   });
 })();
