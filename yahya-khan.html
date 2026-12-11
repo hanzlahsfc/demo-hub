@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070b10">
+  <meta name="color-scheme" content="dark">
+  <title>Yahya Khan — Cemzlah Demo Lab</title>
+  <meta name="description" content="Portfolio for a Pakistani travel creator, documenting rides from Pakistan to South America.">
+  <link rel="stylesheet" href="/assets/viewer.css">
+  <noscript>
+    <style>
+      .viewer-overlay { display: none !important; }
+      .viewer-error { display: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="back" href="/" aria-label="All demos">
+        <svg class="back__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5m0 0 6-6m-6 6 6 6"></path>
+        </svg>
+        <span class="back__label">All demos</span>
+      </a>
+
+      <div class="bar__center">
+        <span class="bar__name" title="Yahya Khan">Yahya Khan</span>
+        <span class="bar__tag">Portfolio</span>
+      </div>
+
+      <button class="standalone" type="button" data-fullscreen aria-label="Toggle full screen">
+        <svg class="standalone__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 9V4h5"></path>
+          <path d="M20 9V4h-5"></path>
+          <path d="M4 15v5h5"></path>
+          <path d="M20 15v5h-5"></path>
+        </svg>
+        <span class="standalone__label">Full screen</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <iframe
+      class="frame"
+      data-viewer-frame
+      src="https://yahya-khan-gamma.vercel.app"
+      title="Yahya Khan"
+      loading="eager"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allow="clipboard-write; fullscreen; autoplay"></iframe>
+
+    <div class="viewer-overlay" data-viewer-overlay role="status" aria-live="polite">
+      <span class="spinner" aria-hidden="true"></span>
+      <p class="viewer-overlay__text">Loading <strong>Yahya Khan</strong>…</p>
+    </div>
+
+    <div class="viewer-error" data-viewer-error role="alert">
+      <div class="viewer-error__inner">
+        <p><strong>Yahya Khan</strong> could not be loaded here. It may need a moment more.</p>
+        <a class="viewer-error__link" href="/yahya-khan">Try again</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="/assets/viewer.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+[
+    {
+        "slug":  "bismillah",
+        "url":  "https://demo-buisiness-software.vercel.app",
+        "status":  200,
+        "title":  "Bismillah Business Suite",
+        "xfo":  "",
+        "frameAncestors":  false,
+        "ok":  true,
+        "shot":  "/assets/shots/bismillah.png"
+    },
+    {
+        "slug":  "tikka-pos",
+        "url":  "https://new-punjab-tikka-pos.vercel.app",
+        "status":  200,
+        "title":  "New Punjab Tikka Shop — POS",
+        "xfo":  "",
+        "frameAncestors":  false,
+        "ok":  true,
+        "shot":  "/assets/shots/tikka-pos.png"
+    },
+    {
+        "slug":  "az-food-corner",
+        "url":  "https://www.azfoodcorner.com",
+        "status":  200,
+        "title":  "AZ Food Corner",
+        "xfo":  "",
+        "frameAncestors":  false,
+        "ok":  true,
+        "shot":  "/assets/shots/az-food-corner.png"
+    },
+    {
+        "slug":  "nutrayolk",
+        "url":  "https://nutrayolk.vercel.app",
+        "status":  200,
+        "title":  "Nutra Yolk | Egg Trading | Wholesale Egg Supplier, Karachi",
+        "xfo":  "",
+        "frameAncestors":  false,
+        "ok":  true,
+        "shot":  "/assets/shots/nutrayolk.png"
+    },
+    {
+        "slug":  "bismillah-boutique",
+        "url":  "https://bismillah-boutique.vercel.app",
+        "status":  200,
+        "title":  "Bismillah Boutique",
+        "xfo":  "",
+        "frameAncestors":  false,
+        "ok":  true,
+        "shot":  "/assets/shots/bismillah-boutique.png"
+    },
+    {
+        "slug":  "hisabok",
+        "url":  "https://hisabok.vercel.app",
+        "status":  200,
+        "title":  "Hisabok · حسابوک",
+        "xfo":  "",
+        "frameAncestors":  false,
+        "ok":  true,
+        "shot":  "/assets/shots/hisabok.png"
+    },
+    {
+        "slug":  "japanmobiles",
+        "url":  "https://japanmobiles.vercel.app",
+        "status":  200,
+        "title":  "Japan Mobiles \u0026 Accessories",
+        "xfo":  "",
+        "frameAncestors":  false,
+        "ok":  true,
+        "shot":  "/assets/shots/japanmobiles.png"
+    },
+    {
+        "slug":  "thenookbite",
+        "url":  "https://thenookbite.com",
+        "status":  200,
+        "title":  "The Nook Bite — Order Online",
+        "xfo":  "",
+        "frameAncestors":  false,
+        "ok":  true,
+        "shot":  "/assets/shots/thenookbite.png"
+    },
+    {
+        "slug":  "zalores",
+        "url":  "https://zalores.vercel.app",
+        "status":  200,
+        "title":  "Zalores",
+        "xfo":  "",
+        "frameAncestors":  false,
+        "ok":  true,
+        "shot":  "/assets/shots/zalores.png"
+    },
+    {
+        "slug":  "yahya-khan",
+        "url":  "https://yahya-khan-gamma.vercel.app",
+        "status":  200,
+        "title":  "Yahya Khan — Awaragard | Pakistani Travel Creator",
+        "xfo":  "",
+        "frameAncestors":  false,
+        "ok":  true,
+        "shot":  "/assets/shots/yahya-khan.png"
+    },
+    {
+        "slug":  "hisab",
+        "url":  "https://hisab-theta-nine.vercel.app",
+        "status":  200,
+        "title":  "Hisab",
+        "xfo":  "",
+        "frameAncestors":  false,
+        "ok":  true,
+        "shot":  "/assets/shots/hisab.png"
+    }
+]
