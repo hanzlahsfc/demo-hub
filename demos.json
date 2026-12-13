@@ -36,6 +36,15 @@
       "poweredBy": true
     },
     {
+      "slug": "streaming-website",
+      "name": "Movie Streaming Website",
+      "blurb": "Streaming platform with a cinematic hero, movie and TV catalog, search, watchlist and real HLS video playback.",
+      "url": "https://cinestream-demo-psi.vercel.app",
+      "tags": ["Streaming", "Website", "React"],
+      "accent": "#e11d2e",
+      "featured": true
+    },
+    {
       "slug": "japan-mobiles",
       "name": "Japan Mobiles & Accessories",
       "blurb": "Shop billing for mobiles and accessories. Barcode labels, receipts, customer ledger and sales history.",
