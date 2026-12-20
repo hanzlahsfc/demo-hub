@@ -8,11 +8,11 @@
   },
   "demos": [
     {
-      "slug": "wholesale-pos",
-      "name": "Wholesale Business POS",
-      "blurb": "Wholesale accounting and stock control. Sales, purchases, customer and supplier ledgers, receivables, payables, expenses and reports.",
+      "slug": "retail-pos",
+      "name": "Retail Business POS",
+      "blurb": "Retail accounting and stock control. Sales, purchases, customer and supplier ledgers, receivables, payables, expenses and reports.",
       "url": "https://demo-buisiness-software.vercel.app",
-      "tags": ["Accounting", "Wholesale", "Next.js"],
+      "tags": ["Accounting", "Retail", "Next.js"],
       "accent": "#0d6b5d",
       "featured": true
     },

@@ -38,12 +38,22 @@
     },
     {
       "source": "/bismillah",
-      "destination": "/wholesale-pos",
+      "destination": "/retail-pos",
       "permanent": true
     },
     {
       "source": "/bismillah.html",
-      "destination": "/wholesale-pos",
+      "destination": "/retail-pos",
+      "permanent": true
+    },
+    {
+      "source": "/wholesale-pos",
+      "destination": "/retail-pos",
+      "permanent": true
+    },
+    {
+      "source": "/wholesale-pos.html",
+      "destination": "/retail-pos",
       "permanent": true
     },
     {
