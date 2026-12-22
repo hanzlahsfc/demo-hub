@@ -7,6 +7,17 @@
   const errorPanel = document.querySelector("[data-viewer-error]");
   const timeoutMs = 20000;
 
+  /* A direct link escapes any frame-level browser verification page (e.g.
+     Vercel's bot checkpoint) where the embedded app cannot render. */
+  if (frame) {
+    const targetUrl = frame.src || frame.getAttribute("src") || "";
+    if (targetUrl) {
+      document.querySelectorAll("[data-viewer-open]").forEach((link) => {
+        link.setAttribute("href", targetUrl);
+      });
+    }
+  }
+
   let loaded = false;
   let overlayHidden = false;
   let timer = 0;
